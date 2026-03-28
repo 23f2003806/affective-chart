@@ -1,0 +1,7 @@
+{
+  "prompt": "A quiet classroom filled with rows of small wooden desks, but most desks are empty, only a few children sit scattered far apart, soft morning light entering through dusty windows, one empty chair in the foreground with a small backpack hanging from it, atmosphere of absence and loss, cinematic composition, shallow depth of field, muted colors, realistic textures, emotional and contemplative mood, no text, no labels, no charts, no graphs, no infographic style --ar 3:2 --style raw",
+  "model": "Midjourney v6.1",
+  "dataset_name": "Under-5 Mortality Rate - World Bank",
+  "dataset_url": "https://data.worldbank.org/indicator/SH.DYN.MORT",
+  "insight": "Millions of children die each year before age five, leaving absence where lives should have been."
+}
